@@ -1,0 +1,139 @@
+body
+{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+body div
+{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    flex-direction: column;
+    width: 500px;
+    height: 500px;
+    background-color: beige;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+}
+
+body div div
+{
+    background-color: white;
+    border-radius: 10px;
+    border-width: 0;
+    margin: 6px;
+}
+
+.wordTab
+{
+    width: 80%;
+    text-align: center;
+    font-size: 28pt;
+    font-family: arial, serif;
+    box-shadow: 0 0 15px black;
+    margin-top: 15px;
+}
+
+.answerTab
+{
+    display: flex;
+    height: auto;
+    width: 85%;
+    background-color: transparent;
+}
+
+.statistics
+{
+    background-color: transparent;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    font-size: 24pt;
+    color: darkblue;
+}
+
+.answerTab div
+{
+    height: 50px;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.answerTab div div
+{
+    text-align: center;
+    font-size: 16pt;
+    font-weight: bold;
+}
+
+.correct
+{
+    color: limegreen;
+}
+
+.wrong
+{
+    color: red;
+}
+
+.questionControls
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    flex: content;
+    flex-direction: row;
+    height: 25%;
+    width: auto;
+}
+
+.questionControls button
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    width: 8%;
+    height: 50%;
+    font-size: 16pt;
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    margin: 5px;
+}
+
+.stats
+{
+    text-align: center;
+    font-size: 16pt;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.answerControls
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    height: 25%;
+}
+
+.answerControls input
+{
+    border-width: 3px;
+    border-style: solid;
+    border-color: darkcyan;
+    border-radius: 5px;
+    height: 100%;
+    width: 65%;
+    font-size: 16pt;
+
+}
